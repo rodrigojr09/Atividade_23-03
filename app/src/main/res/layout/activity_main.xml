@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity" >
+
+    <TextView
+        android:id="@+id/txtPedidos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pedidos" />
+
+    <TextView
+        android:id="@+id/txtTipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tipo" />
+
+    <Spinner
+        android:id="@+id/spinnerTipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/txtOpcoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Opções" />
+
+    <Spinner
+        android:id="@+id/spinnerOpcoes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/txtSobremesa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sobremesas de Dia" />
+
+    <CheckBox
+        android:id="@+id/checkPudim"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pudim [10,0]" />
+
+    <CheckBox
+        android:id="@+id/checkDoceLeite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Doce Leite [8,0]" />
+
+    <CheckBox
+        android:id="@+id/checkMousse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mousse [12,0]" />
+
+    <TextView
+        android:id="@+id/txtVenda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tipo Venda" />
+
+    <RadioButton
+        android:id="@+id/radioDelivery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delivery [10,0]" />
+
+    <RadioButton
+        android:id="@+id/radioRetirada"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Retirada" />
+
+    <EditText
+        android:id="@+id/inputQuantidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:text="" />
+
+    <Switch
+        android:id="@+id/switchVista"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="A vista?" />
+
+    <Button
+        android:id="@+id/btnIncluir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="incluir"
+        android:text="Incluir" />
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resultado: " />
+
+</LinearLayout>
